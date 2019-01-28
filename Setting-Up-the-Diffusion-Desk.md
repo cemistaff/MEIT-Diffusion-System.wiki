@@ -2,7 +2,7 @@
 
 ### New Scene Configuration
 
-The items under the _New Scene Configuration_ menu will impact newly created scenes.  This will not change previous scene created in an older configuration.  The configuration will also change the mixers settings to match new scene files.  This setting is meant to be set up long term for a space with a fixed number of inputs and outputs.
+The items under the **New Scene Configuration** menu will impact newly created scenes.  This will not change previous scene created in an older configuration.  The configuration will also change the mixers settings to match new scene files.  This setting is meant to be set up long term for a space with a fixed number of inputs and outputs.
 
 1. **Inputs** define the number of maximum number of channels the mixer expects to receive.
 2. **Speakers** define the number of outputs that will be used to diffuse sound into the space.  These outputs will start at one.
