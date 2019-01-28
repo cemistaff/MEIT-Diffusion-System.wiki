@@ -1,8 +1,11 @@
-## Turning the system on
+# The Mixing Desk
+![Mixing Desk](https://github.com/cemistaff/MEIT-Diffusion-System/blob/master/MIET%20Diffusion%20System/Docs/images/MixingDesk.png)
+
+# Turning the system on
 
 To turn on the diffusion system, open the &quot;MEIT Diffusion System.app&quot; or open the &quot;MEIT Diffusion System&quot; Max project.   After opening the app, turn DSP on so that the audio can run through Max.
 
-## Routing inputs
+# Inputs Management
 
 To route inputs either press the record button on the Mackie MCU faders.  Each input should correspond to an output channel on the diffusion desk-- _for example input 5 will correspond with output 5_.
 
@@ -29,32 +32,32 @@ The routing window also has a menu on the left-hand side that contains speaker g
 
 ### Recording busses
 
+Allows you to created summed busses that send to a hardware output starting after the speaker outputs.
 
+# Managing Outputs
 
-## Attenuating Outputs
+## Fader groups
 
-### Fader groups
+## The master fader
 
-### The master fader
+## Linking and unlinking MCU faders
 
-### Linking and unlinking MCU faders
+# Preset Lists
 
-## Preset Lists
+## Creating a new scene
 
-### Creating a new scene
+## Saving a scene
 
-### Saving a scene
+## Recalling a scene
 
-### Recalling a scene
+## Saving and recalling a preset list
 
-### Saving and recalling a preset list
+# Diffusion Recording
 
-## Diffusion Recording
+## Saving and recalling recordings
 
-### Saving and recalling recordings
+# Speaker View
 
-### Speaker View
-
-## Qlab/OSC integration
+# Qlab/OSC integration
 
 Scene selection and the master fader are controllable via OSC in the diffusion mixer.  This is to allow one person to run a show a task on a different machine-- for instance, doing lights.  The system is set to receive OSC messages on port 4000 and looks to the messages masterFader/{value} and cue/{value}.
