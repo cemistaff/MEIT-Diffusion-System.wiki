@@ -40,4 +40,4 @@ To route inputs either press the record button on the Mackie MCU faders.  Each i
 
 ## Qlab/OSC integration
 
-Scene selection and the master fader are controllable via OSC in the diffusion mixer.  This is to allow one person to run when doing lights.  The system is set to receive OSC messages on port 4000 and looks to the messages masterFader/{value} and cue/{value}.
+Scene selection and the master fader are controllable via OSC in the diffusion mixer.  This is to allow one person to run a show a task on a different machine-- for instance, doing lights.  The system is set to receive OSC messages on port 4000 and looks to the messages masterFader/{value} and cue/{value}.
