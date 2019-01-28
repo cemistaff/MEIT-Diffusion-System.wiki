@@ -2,7 +2,7 @@
 ![Mixing Desk](https://github.com/cemistaff/MEIT-Diffusion-System/blob/master/MIET%20Diffusion%20System/Docs/images/MixingDesk.png)
 + *A* : Indicates if the input is receiving signal 
 + *B* : The Input/Output Number
-+ *C* : Opens the <a href=/#routingwindow>routing window</a>
++ *C* : Opens the <a href=https://github.com/cemistaff/MEIT-Diffusion-System/wiki/Using-the-Diffusion-System#the-routing-window>routing window</a>
 
 # Turning the system on
 
