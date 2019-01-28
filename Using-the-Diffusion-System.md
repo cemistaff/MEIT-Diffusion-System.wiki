@@ -20,7 +20,7 @@ To route inputs either press the record button on the Mackie MCU faders.  Each i
 
 ### The master fader
 
-### Linking MCU faders
+### Linking and unlinking MCU faders
 
 ## Preset Lists
 
