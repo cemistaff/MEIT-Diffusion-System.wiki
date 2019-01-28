@@ -1,5 +1,3 @@
-# Using the Diffusion System
-
 ## Turning the system on
 
 To turn on the diffusion system, open the &quot;MEIT Diffusion System.app&quot; or open the &quot;MEIT Diffusion System&quot; Max project.   After opening the app, turn DSP on so that the audio can run through Max.
