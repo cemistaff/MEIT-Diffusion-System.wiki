@@ -1,5 +1,3 @@
-# Setting Up the Diffusion Desk
-
 ## Mixer Settings
 
 ### New Scene Configuration
