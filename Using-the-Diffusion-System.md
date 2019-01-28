@@ -16,9 +16,9 @@ The routing window allows you to spatially diffuse an input channel to any numbe
 + *B*: Allows the selection of sets of speakers.  These coordinate to commonly used setups in the MEIT space.
 + *C*: This menu specifies a recording bus.  These are additional output channels that can be routed to another device for recording.  At the time of writing these busses are send to the recording computer in the MEIT.
 + *D*: A graphical interface that gives a spacial map of where each output channel sends to a given speaker.
-+_D1_: The output channel
-+_D2_: A check box that will turn the speaker to 100% or off.
-+_D3_: A number box that allows for finer control of the output level than a checkbox
++ _D1_: The output channel
++ _D2_: A check box that will turn the speaker to 100% or off.
++ _D3_: A number box that allows for finer control of the output level than a checkbox
 
 ### Using the keyboard to navigate
 While in the routing window, you may use the left and right arrow keys on the keyboard to move between selected inputs.
