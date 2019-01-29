@@ -3,6 +3,19 @@
 + *A* : Indicates if the input is receiving signal 
 + *B* : The Input/Output Number
 + *C* : Opens the <a href=https://github.com/cemistaff/MEIT-Diffusion-System/wiki/Using-the-Diffusion-System#the-routing-window>routing window</a>
++ *D* : Meter displaying and attenuating the output level for the associated output channel
++ *E* : Sets the meter to 0 dB; is mapped to the "solo" button on the MCU faders
++ *F* : Sets the meter to -inf dB; is mapped to the "mute" button on the MCU faders
++ *G* : Attenuates the master output level
++ *H* : Toggles the link between the onscreen faders and the MCU midi controller faders;  the master will remain linked
++ *I* : Changes groups of speakers to 0 dB if on and -inf dB if off
++ *J* : Displays the output level sent to the recording busses
++ *K* : The diffusion recording module
+    - _K1_ : Starts and stops recording
+    - _K2_ : Starts and stops playback
+    - _K3_ : Saves a diffusion recording
+    - _K4_ : Recalls a diffusion recording
++ *L* : Opens a graphical display of the speaker levels
 
 # Turning the system on
 
