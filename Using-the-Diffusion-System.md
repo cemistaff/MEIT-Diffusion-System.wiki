@@ -1,21 +1,21 @@
 # The Mixing Desk
 ![Mixing Desk](https://github.com/cemistaff/MEIT-Diffusion-System/blob/master/MIET%20Diffusion%20System/Docs/images/MixingDesk.png)
-+ *A* : Indicates if the input is receiving signal 
-+ *B* : The Input/Output Number
-+ *C* : Opens the <a href=https://github.com/cemistaff/MEIT-Diffusion-System/wiki/Using-the-Diffusion-System#the-routing-window>routing window</a>
-+ *D* : Meter displaying and attenuating the output level for the associated output channel
-+ *E* : Sets the meter to 0 dB; is mapped to the "solo" button on the MCU faders
-+ *F* : Sets the meter to -inf dB; is mapped to the "mute" button on the MCU faders
-+ *G* : Attenuates the master output level
-+ *H* : Toggles the link between the onscreen faders and the MCU midi controller faders;  the master will remain linked
-+ *I* : Changes groups of speakers to 0 dB if on and -inf dB if off
-+ *J* : Displays the output level sent to the recording busses
-+ *K* : The diffusion recording module
++ **A** : Indicates if the input is receiving signal 
++ **B** : The Input/Output Number
++ **C** : Opens the <a href=https://github.com/cemistaff/MEIT-Diffusion-System/wiki/Using-the-Diffusion-System#the-routing-window>routing window</a>
++ **D** : Meter displaying and attenuating the output level for the associated output channel
++ **E** : Sets the meter to 0 dB; is mapped to the "solo" button on the MCU faders
++ **F** : Sets the meter to -inf dB; is mapped to the "mute" button on the MCU faders
++ **G** : Attenuates the master output level
++ **H** : Toggles the link between the onscreen faders and the MCU midi controller faders;  the master will remain linked
++ **I** : Changes groups of speakers to 0 dB if on and -inf dB if off
++ **J** : Displays the output level sent to the recording busses
++ **K** : The diffusion recording module
     - _K1_ : Starts and stops recording
     - _K2_ : Starts and stops playback
     - _K3_ : Saves a diffusion recording
     - _K4_ : Recalls a diffusion recording
-+ *L* : Opens a graphical display of the speaker levels
++ **L** : Opens a graphical display of the speaker levels
 
 # Turning the system on
 
@@ -31,10 +31,10 @@ The routing window allows you to spatially diffuse an input channel to any numbe
 
 ![routing window](https://github.com/cemistaff/MEIT-Diffusion-System/blob/master/MIET%20Diffusion%20System/Docs/images/routingGui_annotated.png)
 
-+ *A*: Shows the selected input channel.  This may be changed to any other input channel by typing in a number.
-+ *B*: Allows the selection of sets of speakers.  These coordinate to commonly used setups in the MEIT space.
-+ *C*: This menu specifies a recording bus.  These are additional output channels that can be routed to another device for recording.  At the time of writing these busses are send to the recording computer in the MEIT.
-+ *D*: A graphical interface that gives a spacial map of where each output channel sends to a given speaker.
++ **A**: Shows the selected input channel.  This may be changed to any other input channel by typing in a number.
++ **B**: Allows the selection of sets of speakers.  These coordinate to commonly used setups in the MEIT space.
++ **C**: This menu specifies a recording bus.  These are additional output channels that can be routed to another device for recording.  At the time of writing these busses are send to the recording computer in the MEIT.
++ **D**: A graphical interface that gives a spacial map of where each output channel sends to a given speaker.
     + _D1_: The output channel
     + _D2_: A check box that will turn the speaker to 100% or off.
     + _D3_: A number box that allows for finer control of the output level than a checkbox
